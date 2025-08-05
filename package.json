@@ -1,0 +1,20 @@
+{
+  "name": "fundraising-intern-portal",
+  "version": "1.0.0",
+  "description": "Full Stack Fundraising Intern Portal",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-deps": "npm install && cd server && npm install && cd ../client && npm install",
+    "start": "cd server && npm start"
+  },
+  "keywords": ["fundraising", "intern", "portal", "fullstack"],
+  "author": "Prashant Raj",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
